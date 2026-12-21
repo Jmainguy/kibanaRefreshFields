@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/Jmainguy/kibanaRefreshFields/compare/v1.0.0...v1.0.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([1238862](https://github.com/Jmainguy/kibanaRefreshFields/commit/1238862a7da3e49b3ab9c680a1d42753cc7ed2b0))
+
 ## [1.0.0](https://github.com/Jmainguy/kibanaRefreshFields/compare/v0.2.1...v1.0.0) (2025-08-28)
 
 
